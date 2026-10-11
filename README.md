@@ -20,7 +20,7 @@ site.
 ## Editions
 
 Astra comes in three sizes. They share one visual system — the same type scale,
-spacing, colours and responsive rules — so a site can move up an edition without
+spacing, colors and responsive rules — so a site can move up an edition without
 being redesigned.
 
 | | **Mini** | [Lite](https://github.com/yixnhuang/astra-lite) | [Full](https://github.com/yixnhuang/astra-full) |
@@ -35,14 +35,14 @@ being redesigned.
 | Repository | **public** | public | private |
 | License | **CC BY-NC-SA 4.0** | CC BY-NC-SA 4.0 | non-commercial |
 
-Mini and Lite carry the same licence; Full is private and non-commercial.
+Mini and Lite carry the same license; Full is private and non-commercial.
 Mini is the one to start from.
 
 ## Screenshots
 
 Rendered from this repository with no content changes: Chromium, 1440 px
 viewport, `deviceScaleFactor` 2, full page. Both captures use the same
-unmodified sample content; only the colour-scheme preference differs.
+unmodified sample content; only the color-scheme preference differs.
 
 | Light | Dark |
 |---|---|
@@ -60,7 +60,7 @@ One scroll, in this order:
    and a row of links.
 2. **Education** (`#education`) — institution, department, degree and dates,
    each with a square logo slot.
-3. **Experience** (`#experience`) — role, organisation and dates, same logo slot.
+3. **Experience** (`#experience`) — role, organization and dates, same logo slot.
 4. **Selected Projects** (`#projects`) — title, one-line description, a 16:9
    thumbnail and a link.
 5. **Footer** — written straight into the page. Unlike the larger editions there
@@ -102,8 +102,8 @@ one-minute edit.
 | To change | Edit |
 |---|---|
 | Everything on the page | `index.html` |
-| Colours, type, spacing | `assets/css/style.css` |
-| Breakpoint behaviour | `assets/css/responsive.css` |
+| Colors, type, spacing | `assets/css/style.css` |
+| Breakpoint behavior | `assets/css/responsive.css` |
 | Portrait | `assets/images/portrait.svg` |
 | Institution logos | `assets/images/institution.svg` |
 | Project thumbnails | `assets/images/project.svg` |
@@ -120,7 +120,7 @@ visitor's own setting decides, and there is nothing to click.
 `assets/js/theme.js` is twelve lines and listens for changes, so switching the
 OS to dark mode switches the page immediately.
 
-Colours live as custom properties on `:root` in `style.css`, with the dark set
+Colors live as custom properties on `:root` in `style.css`, with the dark set
 redefined under `:root[data-theme="dark"]`. Changing the accent means changing
 two values, not hunting through the file.
 
@@ -132,9 +132,9 @@ two values, not hunting through the file.
 ├── assets/
 │   ├── css/
 │   │   ├── style.css       the visual system
-│   │   └── responsive.css  breakpoint behaviour
+│   │   └── responsive.css  breakpoint behavior
 │   ├── js/
-│   │   └── theme.js        follows the OS colour scheme
+│   │   └── theme.js        follows the OS color scheme
 │   └── images/
 │       ├── portrait.svg
 │       ├── institution.svg
@@ -154,11 +154,11 @@ playwright install chromium
 python docs/screenshots/capture.py
 ```
 
-The script serves the repository, loads the homepage under both colour-scheme
+The script serves the repository, loads the homepage under both color-scheme
 preferences, and writes `home-light.png`, `home-dark.png` and `hero.png`. The
 banner's seam position and window height are not hard-coded: the script measures
 the captured page, finds the blank gaps between sections, and puts both the seam
-and the bottom edge at the **centre** of a gap, so neither ever cuts through a
+and the bottom edge at the **center** of a gap, so neither ever cuts through a
 line of text. Change the content and the numbers follow.
 
 See [`docs/screenshots/README.md`](docs/screenshots/README.md) for the details
@@ -183,7 +183,7 @@ In short:
   `Built with Astra Template`; that line, and the notices in the source files,
   stay.
 - **You must** release any template you derive from Astra under the same
-  licence.
+  license.
 - **You may not** use it commercially: no selling it, no template marketplace,
   no paid web-design service built on it.
 
